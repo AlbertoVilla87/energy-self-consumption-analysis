@@ -1,0 +1,22 @@
+# Definición de tarifas eléctricas
+
+tariffs:
+  # Iberdrola Plan Estable (precio único todas las horas)
+  - name: "Iberdrola Plan Estable"
+    type: fixed
+    surplus_price_eur_kwh: 0.06
+    weekend_is_valle: false
+    slots:
+      - name: unico
+        price_eur_kwh: 0.1699
+        hours: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+
+  # Iberdrola Online (precio único todas las horas)
+  - name: "Iberdrola Online"
+    type: fixed
+    surplus_price_eur_kwh: 0.03
+    weekend_is_valle: false
+    slots:
+      - name: unico
+        price_eur_kwh: 0.1099
+        hours: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
